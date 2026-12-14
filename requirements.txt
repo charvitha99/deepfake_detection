@@ -1,0 +1,8 @@
+
+gradio
+transformers
+torch
+torchvision
+opencv-python
+numpy
+Pillow
